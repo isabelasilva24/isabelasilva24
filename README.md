@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Isabela Silva!
 
-<!--
-**isabelasilva24/isabelasilva24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
+💻 Apaixonada por programação e tecnologia
+🚀 Em constante evolução como desenvolvedora
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 Sobre mim
+
+Prazer! Me chamo Isabela, tenho 18 anos e estou no início da minha jornada na área de tecnologia.
+Gosto de sair, me divertir, conversar à toa e claro... programar 👩‍💻
+
+Estou sempre buscando aprender coisas novas e melhorar minhas habilidades!
+
+---
+
+## 🛠️ Tecnologias que estou aprendendo
+
+* 💡 Lógica de Programação
+* ☕ Java
+* 🐍 Python (iniciando)
+* 🌐 Git e GitHub
+
+---
+
+## 📂 Meus Projetos
+
+🔹 [hands-on-algoritmos](#)
+🔹 [una-marvel01-java](#)
+🔹 [algprog-lista-02-java](#)
+🔹 [una-algprog-lista02](#)
+🔹 [una-algprog-lista03](#)
+
+*(em constante atualização 🚧)*
+
+---
+
+## 📫 Como me encontrar
+
+📧 Email: (4261214961@ulife.com.br)
+📱 Instagram: (@_eaebela_)
+
+---
+
+✨ *“Pequenos passos todos os dias levam a grandes conquistas.”* ✨
