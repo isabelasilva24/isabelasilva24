@@ -39,7 +39,7 @@ Estou sempre buscando aprender coisas novas e melhorar minhas habilidades!
 ## 📫 Como me encontrar
 
 📧 Email: (4261214961@ulife.com.br)
-📱 Instagram: (@_eaebela_)
+📱 Instagram: (@isabela.silvaf)
 
 ---
 
