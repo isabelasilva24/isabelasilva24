@@ -8,7 +8,7 @@
 
 ## 🌟 Sobre mim
 
-Prazer! Me chamo Isabela, tenho 18 anos e estou no início da minha jornada na área de tecnologia.
+Prazer! Me chamo Isabela, tenho 19 anos e estou no início da minha jornada na área de tecnologia.
 Gosto de sair, me divertir, conversar à toa e claro... programar 👩‍💻
 
 Estou sempre buscando aprender coisas novas e melhorar minhas habilidades!
